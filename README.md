@@ -1,17 +1,40 @@
 # Hi, I'm Juliana Lacerda 👋
 
-iOS Developer based in Toronto, Canada, focused on **Swift** and **SwiftUI**.
+Software Developer with 15+ years of experience in
+mobile development and system integration.
 
-- 🔭 Currently building **WealthApp** — a portfolio app with Swift 6 concurrency,
-  Keychain + biometric security, and unit/UI tests
-- 🌱 Deepening my skills in Swift 6 concurrency, testing, security and accessibility
-- 💼 Open to iOS Developer roles in Toronto
-- 🌐 Portfolio: [julianalacerda.com](https://www.julianalacerda.com)
+📍 Greater Toronto Area, Canada
 
-## Toolbox
-Swift · SwiftUI · UIKit · MVVM · async/await · XCTest · Keychain · LocalAuthentication
+🌐 [Portfolio](https://julianalacerda.com)
 
-## Featured projects
-- **BabySelfie** — app published on the App Store for parents to follow their babies' growth through photos
-- **WealthApp** — 2026 portfolio project (Swift 6, SwiftUI, MVVM) — link added when published
-```
+## Featured Projects
+
+### TOOL Events Portal
+Production event management platform featuring SharePoint
+integration, secure asset delivery, caching, automated testing
+and CI.
+
+**Stack:** PHP · Microsoft Graph · JavaScript · GitHub Actions
+
+[Live Application](https://events.teamsofourlady.ca/)
+
+### TeamJourney
+Cross-platform community management application.
+
+**Stack:** Kotlin Multiplatform · SwiftUI · Jetpack Compose
+
+🚧 In development
+
+### BabySelfie
+iOS application previously published on the App Store,
+helping parents capture their babies' growth through photos.
+
+## Technical Toolbox
+
+Swift · Objective-C · UIKit · SwiftUI · Java · Kotlin ·
+REST APIs · MVVM · SQLite · Firebase · Git · Automated Testing
+
+## Currently Exploring
+
+Kotlin Multiplatform · Modern Swift · Concurrency ·
+Software Architecture · AI-assisted Development
